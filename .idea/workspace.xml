@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ebf640bd-3957-4c15-9264-bb33056b518f" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/DevConnectApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/config/SecurityConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/config/WebSocketConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/controller/AuthController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/controller/MessageController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/controller/RoomController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/controller/UserController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/dto/AuthResponse.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/dto/LoginRequest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/dto/MessageDTO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/dto/RegisterRequest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/dto/RoomDTO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/dto/UserDTO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/entity/Message.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/entity/Room.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/entity/User.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/repository/MessageRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/repository/RoomRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/repository/UserRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/security/CustomUserDetailsService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/security/JwtAuthenticationFilter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/security/JwtTokenProvider.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/service/MessageService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/service/RoomService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/service/UserService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/websocket/ChatMessageHandler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/target/classes/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/postcss.config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/App.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/components/MessageBubble.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/components/Navbar.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/components/RoomCard.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/index.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/main.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/pages/ChatRoom.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/pages/Dashboard.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/pages/Login.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/pages/Profile.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/pages/Register.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/pages/RoomExplore.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/services/api.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/store/authStore.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/store/websocketStore.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/tailwind.config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/vite.config.js" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseLocalColorSettings">
+    <colors>
+      <entry key="81bae02f-6548-430f-9711-4731f71fe711" value="Blue" />
+    </colors>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/devconnect-backend" />
+  </component>
+  <component name="MavenRunner">
+    <option name="jreName" value="temurin-17" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Dck1j47u0wfgnbPh8PHbGhUb08" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.DevConnectApplication.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.DevConnectApplication.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Abhiv/OneDrive/PROJECTS ON SPRING/DevConnect&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.runner&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Spring Boot.DevConnectApplication">
+    <configuration name="DevConnectApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.devconnect.DevConnectApplication" />
+      <module name="devconnect-backend" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.devconnect.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DevConnectApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="devconnect-backend" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.devconnect.DevConnectApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+        <option name="LaunchBrowser.Before.Run" url="http://localhost:3000" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Application.DevConnectApplication" />
+      <item itemvalue="Spring Boot.DevConnectApplication" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.DevConnectApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ebf640bd-3957-4c15-9264-bb33056b518f" name="Changes" comment="" />
+      <created>1778588532009</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1778588532009</updated>
+      <workItem from="1778588533067" duration="603000" />
+      <workItem from="1778589269740" duration="475000" />
+      <workItem from="1778589770414" duration="3825000" />
+      <workItem from="1778646903709" duration="43000" />
+      <workItem from="1779170378166" duration="912000" />
+      <workItem from="1779171315489" duration="17000" />
+      <workItem from="1779171687459" duration="1347000" />
+      <workItem from="1779376105305" duration="18000" />
+      <workItem from="1779529838873" duration="31000" />
+      <workItem from="1779700215638" duration="31000" />
+      <workItem from="1779965293956" duration="379000" />
+      <workItem from="1779966048695" duration="563000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
