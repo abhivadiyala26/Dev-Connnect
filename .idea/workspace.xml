@@ -5,57 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ebf640bd-3957-4c15-9264-bb33056b518f" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/pom.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/DevConnectApplication.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/config/SecurityConfig.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/config/WebSocketConfig.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/controller/AuthController.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/controller/MessageController.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/controller/RoomController.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/controller/UserController.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/dto/AuthResponse.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/dto/LoginRequest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/dto/MessageDTO.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/dto/RegisterRequest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/dto/RoomDTO.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/dto/UserDTO.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/entity/Message.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/entity/Room.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/entity/User.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/repository/MessageRepository.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/repository/RoomRepository.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/repository/UserRepository.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/security/CustomUserDetailsService.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/security/JwtAuthenticationFilter.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/security/JwtTokenProvider.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/service/MessageService.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/service/RoomService.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/service/UserService.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/java/com/devconnect/websocket/ChatMessageHandler.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/src/main/resources/application.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-backend/target/classes/application.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/package.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/postcss.config.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/App.jsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/components/MessageBubble.jsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/components/Navbar.jsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/components/RoomCard.jsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/index.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/main.jsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/pages/ChatRoom.jsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/pages/Dashboard.jsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/pages/Login.jsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/pages/Profile.jsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/pages/Register.jsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/pages/RoomExplore.jsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/services/api.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/store/authStore.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/src/store/websocketStore.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/tailwind.config.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CodeSphere-frontend/vite.config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -164,7 +114,7 @@
       <workItem from="1779529838873" duration="31000" />
       <workItem from="1779700215638" duration="31000" />
       <workItem from="1779965293956" duration="379000" />
-      <workItem from="1779966048695" duration="563000" />
+      <workItem from="1779966048695" duration="1476000" />
     </task>
     <servers />
   </component>
